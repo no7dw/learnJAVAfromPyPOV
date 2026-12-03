@@ -1,0 +1,5 @@
+[
+  {"sku": "SKU-TEE", "name": "Logo Tee", "unitPrice": "29.90"},
+  {"sku": "SKU-HAT", "name": "Cap", "unitPrice": "15.00"},
+  {"sku": "SKU-MUG", "name": "Mug", "unitPrice": "12.50"}
+]
